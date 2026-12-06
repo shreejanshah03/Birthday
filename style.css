@@ -1,0 +1,41 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+h1 {
+    position: fixed;
+    top: 30px;
+    right: 35px;
+    z-index: 5;
+    color: white;
+    font-size: clamp(20px, 3vw, 36px);
+    text-shadow: 0 0 12px hotpink;
+    animation: glow 1.5s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px pink;
+    }
+
+    to {
+        text-shadow: 0 0 25px hotpink,
+                     0 0 40px pink;
+    }
+}
